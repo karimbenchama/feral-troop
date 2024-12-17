@@ -5,3 +5,4 @@
 - 2024-12-13: style landing page
 - 2024-12-13: fix nonce handling in mint
 - 2024-12-15: add tests for the allowlist
+- 2024-12-17: reduce contract size
