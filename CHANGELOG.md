@@ -7,3 +7,4 @@
 - 2024-12-15: add tests for the allowlist
 - 2024-12-17: reduce contract size
 - 2024-12-18: fix royalty calculation
+- 2024-12-18: add pinata upload helper
