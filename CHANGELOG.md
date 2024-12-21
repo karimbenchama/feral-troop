@@ -8,3 +8,4 @@
 - 2024-12-17: reduce contract size
 - 2024-12-18: fix royalty calculation
 - 2024-12-18: add pinata upload helper
+- 2024-12-21: refactor contract for gas efficiency
