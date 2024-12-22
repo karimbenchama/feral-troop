@@ -11,3 +11,4 @@
 - 2024-12-21: refactor contract for gas efficiency
 - 2024-12-22: fix nonce handling in mint
 - 2024-12-22: clean up unused imports
+- 2024-12-22: optimize tokenURI loop
