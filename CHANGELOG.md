@@ -9,3 +9,4 @@
 - 2024-12-18: fix royalty calculation
 - 2024-12-18: add pinata upload helper
 - 2024-12-21: refactor contract for gas efficiency
+- 2024-12-22: fix nonce handling in mint
